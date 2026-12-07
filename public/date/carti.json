@@ -1,0 +1,59 @@
+[
+  {
+    "id":  1,
+    "titlu": "Ion",
+    "autor": "Liviu Rebreanu",
+    "categorie": "Roman",
+    "pret": 145,
+    "pagini": 420,
+    "rara": false
+  },
+  {
+    "id": 2,
+    "titlu": "Enigma Otiliei",
+    "autor": "George Călinescu",
+    "categorie": "Roman",
+    "pret": 160,
+    "pagini": 512,
+    "rara": true,
+    "anEditie": "1938"
+  },
+  {
+    "id": 3,
+    "titlu": "Poezii",
+    "autor": "Mihai Eminescu",
+    "categorie": "Poezie",
+    "pret": 98,
+    "pagini": 280,
+    "rara": true,
+    "anEditie": "1884"
+  },
+  {
+    "id": 4,
+    "titlu": "Plumb",
+    "autor": "George Bacovia",
+    "categorie": "Poezie",
+    "pret": 75,
+    "pagini": 96,
+    "rara": false
+  },
+  {
+    "id": 5,
+    "titlu": "Scurtă istorie a timpului",
+    "autor": "Stephen Hawking",
+    "categorie": "Știință",
+    "pret": 189,
+    "pagini": 256,
+    "rara": false
+  },
+  {
+    "id": 6,
+    "titlu": "Cosmos",
+    "autor": "Carl Sagan",
+    "categorie": "Știință",
+    "pret": 210,
+    "pagini": 396,
+    "rara": true,
+    "anEditie": "1980"
+  }
+]
